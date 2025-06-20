@@ -46,8 +46,8 @@ num_iters = max_queries / (n_pop × len(shift_set))
 * Make sure the final adversarial example is being created from the original `X_high` and `X_low`, not the intermediate perturbed one.
 
 
-![Alt text](BB-Attack
-/new-algo.png)
+![new-algorithm](BB-Attack/new-algo.png)
+
 
 
 
