@@ -47,7 +47,7 @@ num_iters = max_queries / (n_pop × len(shift_set))
 
 
 ![Alt text](BB-Attack
-/Screenshot 2025-06-19 at 16.58.38.png)
+/new-algo.png)
 
 
 
